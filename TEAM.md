@@ -23,7 +23,9 @@
 
 ### DaoKienCuong-2A202603396
 
-*(Đào Kiên Cường điền phần đóng góp cá nhân tại đây ở Commit 2)*
+- **Công việc đã làm:** Hoàn thiện Mục 2 của dashboard: quét đủ năm vùng, đánh dấu phần chưa đủ dữ liệu, chọn hai giả thuyết nguyên nhân ưu tiên `A1`/`A2` kèm bằng chứng, giới hạn, giải thích thay thế và cách kiểm lại. Với hỗ trợ AI, đối chiếu bản giao việc với hồ sơ P-018 và đầu vào Day 23/Day 25; sửa cách diễn giải số kiểm thử, OCR và luồng sửa nguồn `#129`. Xác nhận nhóm chưa thu thập dữ liệu vận hành, ghi `Chưa đo` thay vì suy ra `0` ca. Chọn Readiness Check, Mollick và chuỗi kiểm soát tin cậy, giải thích vì sao chưa chấm ADKAR; ghi các điểm cần đồng bộ cho người phụ trách Mục 1, 3, 4 và memo.
+- **Minh chứng:** [Dashboard, Mục 2](report/dashboard-v2.md#2-chẩn-đoán-năm-vùng-nguyên-nhân-gốc-và-lựa-chọn-framework), gồm bảng nguồn `E1`–`E5`, quét năm vùng, `A1`/`A2`, framework và ghi chú bàn giao. Phạm vi thực hiện là rà tài liệu và biên soạn; chưa phỏng vấn HR, đo pilot hoặc chạy lại kiểm thử P-018.
+- **Điều đã học:** Chưa có dữ liệu không có nghĩa là kết quả bằng 0; kiểm thử kỹ thuật đạt không chứng minh adoption hay loại trừ lỗi trên ca thật. Framework chỉ hữu ích khi làm rõ điểm cần kiểm và thay đổi thiết kế: điều kiện trước pilot, người nhận ngoại lệ, ranh giới AI tạo nháp–HR duyệt và phép đo kết quả. Khi chưa biết thái độ/kỹ năng HR, cần thu bằng chứng trước khi chấm ADKAR hoặc đề xuất đào tạo.
 
 ### NguyenHaiAnh-2A202603398
 
