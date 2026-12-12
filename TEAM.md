@@ -29,7 +29,9 @@
 
 ### NguyenHaiAnh-2A202603398
 
-*(Nguyễn Hải Anh điền phần đóng góp cá nhân tại đây ở Commit 3)*
+- **Công việc đã làm:** Hoàn thiện bảng Khối A nối trực tiếp `A1`, `A2` với can thiệp cụ thể và các mã chỉ số `M1`–`M5` ở Phần 3 `report/dashboard-v2.md`. Thiết kế chi tiết bảng so sánh AS-IS/TO-BE kèm sơ đồ Mermaid cho cả ba workflow `W1`–`W3` theo ranh giới `Just Me / Delegated / Automated`, quy định rõ người nhận bàn giao, hạn phản hồi và đường lui; xây dựng bảng kiểm soát tin cậy ba thời điểm (Trước – Trong – Sau) kiểm chứng qua ba ca biên và hoàn thiện lộ trình triển khai 30–60–90 ngày có đủ điều kiện qua mốc lẫn xử lý khi trượt mốc.
+- **Minh chứng:** `report/dashboard-v2.md` (Mục 3: Khối A, AS-IS/TO-BE, Kiểm soát tin cậy 3 thời điểm và Lộ trình 30–60–90 ngày).
+- **Điều đã học:** Vẽ workflow mới mà chỉ thêm bước AI không giải quyết được adoption; yếu tố khiến HR dám sử dụng là điểm bàn giao có người nhận, SLA cụ thể và đường lui an toàn khi AI thiếu nguồn hoặc trả lời sai nghe hợp lý.
 
 ### BuiVanLam-2A202603400
 
