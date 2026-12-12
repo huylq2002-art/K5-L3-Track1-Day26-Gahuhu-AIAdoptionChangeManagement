@@ -11,7 +11,7 @@
 | 1 | Lê Quang Huy | 2A202603470 | Nhóm trưởng · Điều phối | Khởi tạo fork, phân công và quản lý nhánh; cập nhật `README.md` và khung `TEAM.md`; viết Phần 1 `report/dashboard-v2.md` (khóa phạm vi, 3 workflow `W1`–`W3`, triệu chứng và đơn vị quan sát); rà soát chéo toàn bộ hồ sơ theo rubric và nộp link fork trên LMS |
 | 2 | Đào Kiên Cường | 2A202603396 | Bằng chứng & QA | Quét năm vùng chẩn đoán, chọn 2 nguyên nhân gốc (`A1`, `A2`) kèm bằng chứng kiểm chứng được từ hồ sơ P-018 và lựa chọn framework phù hợp ở Phần 2 `report/dashboard-v2.md`; kiểm tra giới hạn dữ liệu và tính nhất quán bằng chứng |
 | 3 | Nguyễn Hải Anh | 2A202603398 | Thiết kế Workflow & Can thiệp | Hoàn thiện Khối A, thiết kế workflow AS-IS/TO-BE cho `W1`–`W3`, phân định người–AI và điểm bàn giao, cơ chế kiểm soát tin cậy 3 thời điểm và lộ trình 30–60–90 ngày ở Phần 3 `report/dashboard-v2.md` |
-| 4 | Bùi Văn Lâm | 2A202603400 | Đo lường & Quyết định | Xây Khối B gồm 5 chỉ số hai cấp (`M1`–`M5`), quy tắc so sánh trước–sau và luật quyết định Tiếp tục/Sửa/Dừng ở Phần 4 `report/dashboard-v2.md`; soạn `report/decision-memo.md` và đối chiếu phản biện chéo giữa memo với dashboard |
+| 4 | Bùi Văn Lâm | 2A202603400 | Đo lường & Quyết định | Xây Khối B gồm 6 chỉ số hai cấp (`M1`–`M6`), quy tắc so sánh trước–sau và luật quyết định Tiếp tục/Sửa/Dừng ở Phần 4 `report/dashboard-v2.md`; soạn `report/decision-memo.md` và đối chiếu phản biện chéo giữa memo với dashboard |
 
 ## INDIVIDUAL — Đóng góp của từng thành viên
 
@@ -29,12 +29,12 @@
 
 ### NguyenHaiAnh-2A202603398
 
-- **Công việc đã làm:** Hoàn thiện bảng Khối A nối trực tiếp `A1`, `A2` với can thiệp cụ thể và các mã chỉ số `M1`–`M5` ở Phần 3 `report/dashboard-v2.md`. Thiết kế chi tiết bảng so sánh AS-IS/TO-BE kèm sơ đồ Mermaid cho cả ba workflow `W1`–`W3` theo ranh giới `Just Me / Delegated / Automated`, quy định rõ người nhận bàn giao, hạn phản hồi và đường lui; xây dựng bảng kiểm soát tin cậy ba thời điểm (Trước – Trong – Sau) kiểm chứng qua ba ca biên và hoàn thiện lộ trình triển khai 30–60–90 ngày có đủ điều kiện qua mốc lẫn xử lý khi trượt mốc.
+- **Công việc đã làm:** Hoàn thiện bảng Khối A nối trực tiếp `A1`, `A2` với can thiệp cụ thể và các mã chỉ số `M1`–`M6` ở Phần 3 `report/dashboard-v2.md`. Thiết kế chi tiết bảng so sánh AS-IS/TO-BE kèm sơ đồ Mermaid cho cả ba workflow `W1`–`W3` theo ranh giới `Just Me / Delegated / Automated`, quy định rõ người nhận bàn giao, hạn phản hồi và đường lui; xây dựng bảng kiểm soát tin cậy ba thời điểm (Trước – Trong – Sau) kiểm chứng qua ba ca biên và hoàn thiện lộ trình triển khai 30–60–90 ngày có đủ điều kiện qua mốc lẫn xử lý khi trượt mốc.
 - **Minh chứng:** `report/dashboard-v2.md` (Mục 3: Khối A, AS-IS/TO-BE, Kiểm soát tin cậy 3 thời điểm và Lộ trình 30–60–90 ngày).
 - **Điều đã học:** Vẽ workflow mới mà chỉ thêm bước AI không giải quyết được adoption; yếu tố khiến HR dám sử dụng là điểm bàn giao có người nhận, SLA cụ thể và đường lui an toàn khi AI thiếu nguồn hoặc trả lời sai nghe hợp lý.
 
 ### BuiVanLam-2A202603400
 
-- **Công việc đã làm:** Xây dựng toàn bộ Khối B gồm 5 chỉ số hai cấp (`M1`, `M2` cấp sản phẩm và `M3`, `M4`, `M5` cấp workflow) ở Phần 4 `report/dashboard-v2.md`, chuẩn hóa công thức, mẫu số, trạng thái `Chưa đo` kèm kế hoạch đo baseline, ngưỡng xấu và hành động khắc phục cụ thể cho từng chỉ số; thiết lập quy tắc so sánh trước–sau và bảng luật quyết định Tiếp tục / Sửa / Dừng có thứ tự ưu tiên rủi ro. Trực tiếp soạn `report/decision-memo.md` đủ năm ý cùng phần phản biện chéo đối chiếu khớp toàn bộ mã `W#`, `A#`, `M#` và ngưỡng từ dashboard.
+- **Công việc đã làm:** Xây dựng toàn bộ Khối B gồm 6 chỉ số hai cấp (`M1`, `M2` cấp sản phẩm và `M3`, `M4`, `M5`, `M6` cấp workflow) ở Phần 4 `report/dashboard-v2.md`, chuẩn hóa công thức, mẫu số, trạng thái `Chưa đo` kèm kế hoạch đo baseline, ngưỡng xấu và hành động khắc phục cụ thể cho từng chỉ số; thiết lập quy tắc so sánh trước–sau và bảng luật quyết định Tiếp tục / Sửa / Dừng có thứ tự ưu tiên rủi ro. Trực tiếp soạn `report/decision-memo.md` đủ năm ý cùng phần phản biện chéo đối chiếu khớp toàn bộ mã `W#`, `A#`, `M#` và ngưỡng từ dashboard.
 - **Minh chứng:** `report/dashboard-v2.md` (Mục 4: Khối B, quy tắc đo và luật quyết định), `report/decision-memo.md`.
 - **Điều đã học:** Một dashboard chỉ hữu ích khi mỗi dòng chỉ số đều gắn được với người hành động và điều kiện đổi quyết định; giữ nguyên trạng thái `Chưa đo` và tách rõ đầu ra AI thô với đầu ra sau HR duyệt giúp kết luận trung thực và bảo vệ được trước phản biện.

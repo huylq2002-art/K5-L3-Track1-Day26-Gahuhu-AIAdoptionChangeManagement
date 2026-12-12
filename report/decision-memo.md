@@ -8,11 +8,11 @@
 
 ## QUYẾT ĐỊNH: SỬA *(Đề xuất có điều kiện — hoàn thiện nền dữ liệu, bàn giao và thu bằng chứng trước khi mở pilot; chưa mở rộng)*
 
-> **Trạng thái dữ liệu:** Đây là **đề xuất có điều kiện**, không phải kết luận dựa trên kết quả pilot đã chạy. Nhóm chưa thu thập dữ liệu vận hành thực tế nên toàn bộ chỉ số `M1`–`M5` trên người dùng thật hiện ở trạng thái **`Chưa đo`** (không suy ra `0` ca và không khẳng định adoption đã đạt hay thất bại).
+> **Trạng thái dữ liệu:** Đây là **đề xuất có điều kiện**, không phải kết luận dựa trên kết quả pilot đã chạy. Nhóm chưa thu thập dữ liệu vận hành thực tế nên toàn bộ chỉ số `M1`–`M6` trên người dùng thật hiện ở trạng thái **`Chưa đo`** (không suy ra `0` ca và không khẳng định adoption đã đạt hay thất bại).
 
 ### 1. Triệu chứng và hai nguyên nhân ưu tiên xử lý
 
-P-018 Onboarding Buddy đã có các kết quả kiểm thử kỹ thuật trên phạm vi và môi trường giới hạn (`SDD-208`: `842` ca `pytest` đạt, `133` ca bỏ qua; `SDD-049`: `12/12` ca trên 2 workspace tổng hợp; `SDD-215`: `15` câu hướng dẫn ứng dụng và `44` kiểm thử đạt; `SDD-216`: `94` kiểm thử đạt cho phân hệ `HR Helper Buddy`), nhưng **chưa có dữ liệu vận hành (`Chưa đo`) để xác nhận Chuyên viên HR vận hành hội nhập hoàn tất ba luồng `W1` (tiếp nhận–xuất bản nguồn Four C), `W2` (duyệt nháp–lộ trình trước cấp tài khoản) và `W3` (hỏi đáp RAG–sửa nguồn sai) qua hệ thống hay tạo ra giá trị thực tế**.
+P-018 Onboarding Buddy đã có các kết quả kiểm thử kỹ thuật trên phạm vi và môi trường giới hạn (`SDD-208`: `842` ca `pytest` đạt, `133` ca bỏ qua; `SDD-049`: `12/12` ca trên 2 workspace tổng hợp; `SDD-215`: `15` câu hướng dẫn ứng dụng và `44` kiểm thử đạt; `SDD-216`: `94` kiểm thử đạt cho phân hệ `HR Helper Buddy`), nhưng **quy trình vận hành của Chuyên viên HR vận hành hội nhập vẫn đang bị nghẽn ngay tại ba điểm chuyển giao của `W1` (xuất bản nguồn Four C), `W2` (duyệt lộ trình & cấp tài khoản) và `W3` (hỏi đáp RAG & xử lý nguồn sai), với toàn bộ dữ liệu vận hành thực tế hiện ở trạng thái `Chưa đo`** (không suy ra `0` ca; các biểu hiện thực địa như ca chờ hay làm lại sẽ được đo trực tiếp qua 14 ngày baseline).
 
 Qua quét đủ năm vùng (trong đó vùng Con người đánh dấu rõ `Chưa đủ dữ liệu`), nhóm chốt hai nguyên nhân gốc ưu tiên kiểm chứng:
 - **`A1` (Tin cậy & Sẵn sàng):** Thiếu bộ bằng chứng chất lượng theo đúng 2 vị trí thí điểm và chưa có xác nhận điều kiện dùng dữ liệu pilot.
@@ -33,16 +33,16 @@ Qua quét đủ năm vùng (trong đó vùng Con người đánh dấu rõ `Chư
 ### 3. Can thiệp chính (khớp Khối A trong dashboard)
 
 1. **Xử lý `A1`:** Lead HR cùng ATDL/IT ký xác nhận điều kiện dữ liệu pilot (`PR-Q1`, `AUTH-01`); QA cùng 2 HR lập và chấm chéo bộ đề đề xuất `≥ 200` ca theo 2 vị trí thí điểm (gồm `≥ 40` ca ngoại lệ/sai quyền, tách riêng 4 loại lỗi: trích dẫn, chính sách, phân quyền, thiếu nguồn) trước Ngày 30 và mở rộng `≥ 500` ca trước Ngày 60; áp chuỗi kiểm soát 3 thời điểm.
-2. **Xử lý `A2`:** Áp luồng TO-BE `W1`–`W3` kèm owner và SLA (đầu mối cấp bản thay thế `≤ 24 giờ` ở `W1`, lịch trực hàng chờ HR `≤ 4 giờ làm việc` ở `W3`, diễn tập SOP sửa nguồn `#129` trong `≤ 4 giờ` tách khỏi mẫu vận hành); xác nhận đường giữ nháp `W3` cho Mức 0; lập sổ ca ẩn danh đầu–cuối đo `14` ngày baseline và theo dõi đủ 5 chỉ số `M1`–`M5`.
+2. **Xử lý `A2`:** Áp luồng TO-BE `W1`–`W3` kèm owner và SLA (đầu mối cấp bản thay thế `≤ 24 giờ` ở `W1`, lịch trực hàng chờ HR `≤ 4 giờ làm việc` ở `W3`, diễn tập SOP sửa nguồn `#129` trong `≤ 4 giờ` tách khỏi mẫu vận hành); xác nhận đường giữ nháp `W3` cho Mức 0; lập sổ ca ẩn danh đầu–cuối (áp bộ 7 trường cho ca AI và bộ 5 trường + `N/A_manual` cho ca thủ công) đo `14` ngày baseline và theo dõi đủ 6 chỉ số `M1`–`M6`.
 
 ### 4. Quyết định, ngưỡng đổi quyết định và giới hạn
 
 Nhóm đề xuất chốt **Sửa** ở hiện tại: **chưa bật tự trả lời, chưa đưa dữ liệu thật vào trước khi qua cổng Ngày 30 và chưa mở rộng toàn công ty**. Kế hoạch pilot đề xuất giới hạn `20–30` nhân viên mới (2 vị trí), trần `1.000` lượt và tổng chi phí trực tiếp tối đa `3,4` triệu đồng trong 90 ngày:
 
-- **Chuyển sang Tiếp tục trong pilot (bật Mức 1 hẹp tại Ngày 60):** Chỉ khi đạt đồng thời `M2 = 0` sự cố sai quyền trên `≥ 500` ca, `M1 ≥ 95%` (citation `100%`, auto-check `≥ 80%`, judge `≥ 4,0/5`), `M3a < 15%` trên `≥ 500` lượt Mức 0, `M4b ≥ 90%` đúng SLA `≤ 4 giờ`, `M5a ≥ 98%` và dự báo `M5b ≤ 2.200 đ/ca`.
-- **Chốt Mở rộng (đầu tư tầng Tiếp theo tại Ngày 90):** Chỉ khi duy trì `M2 = 0`, `M1 ≥ 95%` trên `≥ 500` ca, tỷ lệ tự xử lý không cần HR sửa `≥ 40%`, đạt `≥ 60` lượt đúng/tuần, `M4a ≤ 3 phút`, `M4b ≥ 90%`, `M5b ≤ 2.200 đ/ca` và đủ chủ sở hữu vận hành.
-- **Buộc Dừng / Cô lập khẩn cấp:** Bất kỳ lúc nào phát sinh `M2 ≥ 1` sự cố sai quyền, HOẶC quá Ngày 30 (+14 ngày gia hạn) không ký duyệt được điều kiện dữ liệu pilot, HOẶC Ngày 90 trượt ngưỡng chất lượng/chi phí sau 1 vòng chỉnh sửa. Đường lui khi dừng: khóa ngay luồng AI bị ảnh hưởng về Mức 0 hoặc hàng chờ HR thủ công, cô lập nguồn lỗi trong `≤ 4 giờ` bằng `#129`, bảo toàn tài liệu tĩnh và lịch sử học cũ của nhân viên.
-- **Quy tắc ưu tiên khi chỉ số trái chiều:** `M2` (an toàn phân quyền) > `M1`, `M3` (chất lượng & công sửa) > `M4b`, `M5` (SLA & chi phí) > `M4a` (tốc độ & lượt dùng).
+- **Chuyển sang Tiếp tục trong pilot (bật Mức 1 hẹp tại Ngày 60):** Chỉ khi đạt đồng thời `M2 = 0` sự cố sai quyền trên `≥ 500` ca, `M1 ≥ 95%` (citation `100%`, bộ `eval/` đạt `auto-check ≥ 80%`, `judge ≥ 4,0/5`), `M3a < 15%` trên `≥ 500` lượt Mức 0, `M4b ≥ 90%` đúng SLA `≤ 4 giờ`, `M5a ≥ 98%` và dự báo `M5b ≤ 2.200 đ/ca`.
+- **Chốt Mở rộng (đầu tư tầng Tiếp theo tại Ngày 90):** Chỉ khi duy trì `M2 = 0`, `M1 ≥ 95%` trên `≥ 500` ca, `M6a ≥ 40%` (tỷ lệ tự xử lý Mức 1 trên tổng ca `W3` hợp lệ), `M6b ≥ 60` lượt đúng/tuần (tính theo `floor(N_auto × p_QA)` từ mẫu QA ngẫu nhiên `≥ 15%` và tối thiểu `30` ca/tuần, hoặc chấm `100%` nếu `< 30` ca), `M4a ≤ 3 phút`, `M4b ≥ 90%`, `M5b ≤ 2.200 đ/ca` và đủ chủ sở hữu vận hành.
+- **Buộc Dừng / Cô lập khẩn cấp:** Bất kỳ lúc nào phát sinh `M2 ≥ 1` sự cố sai quyền, HOẶC quá Ngày 30 (+14 ngày gia hạn) không ký duyệt được điều kiện dữ liệu pilot, HOẶC Ngày 90 trượt ngưỡng chất lượng/sản lượng/chi phí (`M1`, `M6a`, `M6b`, `M4b`, `M5b`) sau 1 vòng chỉnh sửa. Đường lui khi dừng: khóa ngay luồng AI bị ảnh hưởng về Mức 0 hoặc hàng chờ HR thủ công, cô lập nguồn lỗi trong `≤ 4 giờ` bằng `#129`, bảo toàn tài liệu tĩnh và lịch sử học cũ của nhân viên.
+- **Quy tắc ưu tiên khi chỉ số trái chiều:** `M2` (an toàn phân quyền) > `M1`, `M3` (chất lượng & công sửa) > `M4b`, `M5` (SLA & chi phí) > `M6`, `M4a` (tỷ lệ tự xử lý, sản lượng & tốc độ).
 
 ### 5. Việc tiếp theo trong 30 ngày tới
 
@@ -71,6 +71,6 @@ Theo [quy định sử dụng AI](../RULES.md#sử-dụng-ai), nhóm ghi nhận 
 - **Đã dùng vào việc gì:**
   - *Lê Quang Huy (Mục 1 & rà soát tổng thể):* Dùng AI hỗ trợ rà thiếu sót theo rubric, kiểm tra tính nhất quán giữa 4 mục của dashboard với memo và đối chiếu liên kết/quy cách nộp bài.
   - *Đào Kiên Cường (Mục 2):* Dùng AI hỗ trợ đối chiếu rubric, rà các hồ sơ nguồn P-018 nêu trong `E1`–`E5` và biên soạn Mục 2.
-  - *Bùi Văn Lâm (Mục 4 & Memo):* Dùng AI hỗ trợ soạn khung Khối B (`M1`–`M5`), luật quyết định, memo và rà đối chiếu mã `W#`, `A#`, `M#` với dashboard.
-- **Đã giữ hoặc sửa gì:** Giữ nguyên phạm vi, công thức, ngưỡng quyết định và toàn bộ trạng thái `Chưa đo` của nhóm. Đã chủ động sửa suy diễn “chưa đo = `0` ca” sang `Chưa đo`, đính chính số kiểm thử `SDD-208` (`842` đạt, `133` bỏ qua), cập nhật đúng hiện trạng đã triển khai kỹ thuật của `#129` và cơ chế yêu cầu tệp thay thế khi tắt OCR (`PR-02`), tách rõ log HR Helper Buddy (`SDD-216`) khỏi sổ ca xuyên `W1`–`W3`, và gỡ các ghi chú bàn giao nội bộ khỏi bản nộp cuối. Không nhờ AI tạo phỏng vấn, log, trích dẫn hay kết quả pilot giả; mọi số kiểm thử đều lấy từ hồ sơ P-018.
+  - *Bùi Văn Lâm (Mục 4 & Memo):* Dùng AI hỗ trợ soạn khung Khối B (`M1`–`M6`), luật quyết định, memo và rà đối chiếu mã `W#`, `A#`, `M#` với dashboard.
+- **Đã giữ hoặc sửa gì:** Giữ nguyên phạm vi, ngưỡng quyết định và toàn bộ trạng thái `Chưa đo` của nhóm. Đã chủ động sửa suy diễn “chưa đo = `0` ca” sang `Chưa đo`, đính chính số kiểm thử `SDD-208` (`842` đạt, `133` bỏ qua), cập nhật đúng hiện trạng đã triển khai kỹ thuật của `#129` và cơ chế yêu cầu tệp thay thế khi tắt OCR (`PR-02`), tách rõ log HR Helper Buddy (`SDD-216`) khỏi sổ ca xuyên `W1`–`W3`, bổ sung chỉ số `M6` (`M6a`, `M6b`) cùng quy ước `N/A_manual` ở `M5a` và giờ hành chính ở `M4a` để bảo đảm đo lặp lại được, đồng thời gỡ các ghi chú bàn giao nội bộ khỏi bản nộp cuối. Không nhờ AI tạo phỏng vấn, log, trích dẫn hay kết quả pilot giả; mọi số kiểm thử đều lấy từ hồ sơ P-018.
 - **Kiểm lại bằng cách nào:** Thành viên tự đọc đối chiếu trực tiếp từng nguồn `E1`–`E5` trong hồ sơ P-018 và đầu vào Day 23/Day 25, xác nhận trạng thái dữ liệu vận hành hiện tại, rà khớp toàn bộ mã `E#`, `W#`, `A#`, `M#`, công thức, đường lui ngoại lệ và checklist trong `RUBRIC.md`/`SUBMISSION.md` trước khi chốt nộp.
