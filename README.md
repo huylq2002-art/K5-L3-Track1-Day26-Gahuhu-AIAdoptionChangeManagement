@@ -1,5 +1,16 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+## Bài làm của nhóm Gahuhu
+
+- **Nhóm:** Gahuhu · **Nhóm trưởng:** Lê Quang Huy (`2A202603470`)
+- **Tình huống áp dụng:** P-018 Onboarding Buddy (luồng hỏi đáp RAG có trích dẫn và sinh nháp bài học Four C cho nhóm Chuyên viên HR vận hành hội nhập)
+- **Hồ sơ nộp bài:**
+  - Danh sách thành viên và đóng góp cá nhân: [TEAM.md](TEAM.md)
+  - Dashboard Hành Động v2 (Phạm vi, Chẩn đoán, Khối A/B, AS-IS/TO-BE, Lộ trình 30–60–90, Luật quyết định): [report/dashboard-v2.md](report/dashboard-v2.md)
+  - Memo quyết định ngắn: [report/decision-memo.md](report/decision-memo.md)
+
+---
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập
