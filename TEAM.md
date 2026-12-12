@@ -35,4 +35,6 @@
 
 ### BuiVanLam-2A202603400
 
-*(Bùi Văn Lâm điền phần đóng góp cá nhân tại đây ở Commit 4)*
+- **Công việc đã làm:** Xây dựng toàn bộ Khối B gồm 5 chỉ số hai cấp (`M1`, `M2` cấp sản phẩm và `M3`, `M4`, `M5` cấp workflow) ở Phần 4 `report/dashboard-v2.md`, chuẩn hóa công thức, mẫu số, trạng thái `Chưa đo` kèm kế hoạch đo baseline, ngưỡng xấu và hành động khắc phục cụ thể cho từng chỉ số; thiết lập quy tắc so sánh trước–sau và bảng luật quyết định Tiếp tục / Sửa / Dừng có thứ tự ưu tiên rủi ro. Trực tiếp soạn `report/decision-memo.md` đủ năm ý cùng phần phản biện chéo đối chiếu khớp toàn bộ mã `W#`, `A#`, `M#` và ngưỡng từ dashboard.
+- **Minh chứng:** `report/dashboard-v2.md` (Mục 4: Khối B, quy tắc đo và luật quyết định), `report/decision-memo.md`.
+- **Điều đã học:** Một dashboard chỉ hữu ích khi mỗi dòng chỉ số đều gắn được với người hành động và điều kiện đổi quyết định; giữ nguyên trạng thái `Chưa đo` và tách rõ đầu ra AI thô với đầu ra sau HR duyệt giúp kết luận trung thực và bảo vệ được trước phản biện.
